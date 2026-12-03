@@ -1,11 +1,12 @@
 class Solution:
     def missingNumber(self, nums: list[int]) -> int:
-        s =(nums)
-        n =len(s)
-        for i in range(n):
-            if i not in nums:
-                return i
-        return i+1
+        n =len(nums)
+        total =0
+        natualsum =n*(n+1)//2
+        for i in nums:
+            total +=i
+        return natualsum-total
+
 
 
         
