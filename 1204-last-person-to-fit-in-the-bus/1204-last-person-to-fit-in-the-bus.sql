@@ -1,11 +1,7 @@
-SELECT person_name
-FROM (
-    SELECT
-        person_name,
-        turn,
-        SUM(weight) OVER (ORDER BY turn) AS total_weight
-    FROM Queue
-) t
-WHERE total_weight <= 1000
-ORDER BY turn DESC
-LIMIT 1;
+with cte as(select
+person_name,
+sum(weight) over(order by turn ) as Total
+from Queue
+)
+select person_name from cte where Total<=1000
+order by Total desc limit 1
