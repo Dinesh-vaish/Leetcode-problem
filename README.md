@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0097-interleaving-string) |
+| [0125-valid-palindrome](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Dinesh-vaish/Practic/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0139-word-break) |
 | [0299-bulls-and-cows](https://github.com/Dinesh-vaish/Practic/tree/master/0299-bulls-and-cows) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Dinesh-vaish/Practic/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/Dinesh-vaish/Practic/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0287-find-the-duplicate-number) |
