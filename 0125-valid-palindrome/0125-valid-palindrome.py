@@ -3,9 +3,7 @@ class Solution:
         n =len(s)
         ans =""
         for ch in s:
-            if ch.isalpha():
-                ans +=ch.lower()
-            elif ch.isdigit():
+            if ch.isalnum():
                 ans +=ch.lower()
         return ans==ans[::-1]
 
