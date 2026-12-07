@@ -1,8 +1,10 @@
 class Solution:
     def findMin(self, nums: list[int]) -> int:
-        mini =nums[0]
-        for i in nums:
-            if i<mini:
-                mini =i
-        return mini
-        
+        left, right = 0, len(nums) - 1
+        while left < right:
+            mid = left + (right - left) // 2
+            if nums[mid] > nums[right]:
+                left = mid + 1
+            else:
+                right = mid
+        return nums[left]
