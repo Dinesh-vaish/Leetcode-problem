@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/Dinesh-vaish/Practic/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Dinesh-vaish/Practic/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Dinesh-vaish/Practic/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0268-missing-number) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Dinesh-vaish/Practic/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Dinesh-vaish/Practic/tree/master/0076-minimum-window-substring) |
+| [0209-minimum-size-subarray-sum](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0209-minimum-size-subarray-sum) |
 | [0413-arithmetic-slices](https://github.com/Dinesh-vaish/Practic/tree/master/0413-arithmetic-slices) |
 | [0643-maximum-average-subarray-i](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0643-maximum-average-subarray-i) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Dinesh-vaish/Practic/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0162-find-peak-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0287-find-the-duplicate-number) |
@@ -639,6 +642,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0724-find-pivot-index) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
