@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Dinesh-vaish/Practic/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Dinesh-vaish/Practic/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Dinesh-vaish/Practic/tree/master/3731-find-missing-elements) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Dinesh-vaish/Practic/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Dinesh-vaish/Practic/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Dinesh-vaish/Practic/tree/master/3731-find-missing-elements) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Enumeration
 |  |
 | ------- |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Dinesh-vaish/Practic/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Dinesh-vaish/Practic/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Number Theory
 |  |
 | ------- |
@@ -404,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0299-bulls-and-cows](https://github.com/Dinesh-vaish/Practic/tree/master/0299-bulls-and-cows) |
 | [0811-subdomain-visit-count](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0819-most-common-word) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -614,6 +618,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0686-repeated-string-match](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0686-repeated-string-match) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -679,4 +684,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0050-powx-n) |
+## Rolling Hash
+|  |
+| ------- |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/4109-count-valid-suffix-sorts-ii) |
+## Hash Function
+|  |
+| ------- |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/4109-count-valid-suffix-sorts-ii) |
 <!---LeetCode Topics End-->
