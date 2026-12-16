@@ -708,6 +708,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0010-regular-expression-matching) |
 | [0050-powx-n](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0050-powx-n) |
+| [0203-remove-linked-list-elements](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0203-remove-linked-list-elements) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -732,4 +733,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/3737-count-subarrays-with-majority-element-i) |
+## Linked List
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
