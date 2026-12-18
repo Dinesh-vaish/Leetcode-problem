@@ -1,20 +1,18 @@
 class Solution:
     def generateParenthesis(self, n: int) -> list[str]:
-
-        ans = []
-
-        def backtrack(curr, open_count, close_count):
-
-            if len(curr) == 2 * n:
-                ans.append(curr)
-                return
-
-            if open_count < n:
-                backtrack(curr + "(", open_count + 1, close_count)
-
-            if close_count < open_count:
-                backtrack(curr + ")", open_count, close_count + 1)
-
-        backtrack("", 0, 0)
-
+        ans =[]
+        def backtrack(open, close,combi):
+            if open==n and close==n:
+                ans.append(combi)
+                return 
+            if open<n:
+                backtrack(open+1,close,combi+'(')
+            if close<open:
+                backtrack(open,close+1,combi+')')
+        backtrack(0,0,"")
         return ans
+        
+
+
+        
+        
