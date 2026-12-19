@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Dinesh-vaish/Practic/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Dinesh-vaish/Practic/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Dinesh-vaish/Practic/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3782-last-remaining-integer-after-alternating-deletion-operations](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/3782-last-remaining-integer-after-alternating-deletion-operations) |
 ## Geometry
 |  |
 | ------- |
@@ -710,6 +711,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0206-reverse-linked-list) |
+| [3782-last-remaining-integer-after-alternating-deletion-operations](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/3782-last-remaining-integer-after-alternating-deletion-operations) |
 ## Rolling Hash
 |  |
 | ------- |
