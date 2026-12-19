@@ -1,24 +1,19 @@
 class Solution:
-
-    def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:
-        result = []
-
-        def backtrack(start, current, total):
-            if total == target:
-                result.append(current.copy())
+    def combinationSum(self, candidates: list[int], target: int) -> list[list[int]]:
+        ans =[]
+        curr =[]
+        def generate(target,index):
+            if target==0:
+                ans.append(curr.copy())
                 return
-
-            if total > target:
+            if target<0 or index>=len(candidates):
                 return
+            curr.append(candidates[index])
+            generate(target-candidates[index],index)
+            curr.pop()
+            generate(target,index+1)
+        generate(target,0)
+        return ans
             
-            for i in range(start,len(candidates)):
-                current.append(candidates[i])
-
-                backtrack(i, current, total + candidates[i])
-
-                current.pop()
-        backtrack(0,[],0)
-
-        return result
 
         
