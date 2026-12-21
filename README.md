@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1109-corporate-flight-bookings](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1109-corporate-flight-bookings) |
 | [1250-check-if-it-is-a-good-array](https://github.com/Dinesh-vaish/Practic/tree/master/1250-check-if-it-is-a-good-array) |
 | [1288-remove-covered-intervals](https://github.com/Dinesh-vaish/Practic/tree/master/1288-remove-covered-intervals) |
+| [1335-minimum-difficulty-of-a-job-schedule](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1406-stone-game-iii](https://github.com/Dinesh-vaish/Practic/tree/master/1406-stone-game-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Dinesh-vaish/Practic/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0792-number-of-matching-subsequences](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0792-number-of-matching-subsequences) |
 | [0877-stone-game](https://github.com/Dinesh-vaish/Practic/tree/master/0877-stone-game) |
+| [1335-minimum-difficulty-of-a-job-schedule](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1406-stone-game-iii](https://github.com/Dinesh-vaish/Practic/tree/master/1406-stone-game-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
