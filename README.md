@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Dinesh-vaish/Practic/tree/master/0189-rotate-array) |
 | [0223-rectangle-area](https://github.com/Dinesh-vaish/Practic/tree/master/0223-rectangle-area) |
+| [0258-add-digits](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Dinesh-vaish/Practic/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0268-missing-number) |
 | [0470-implement-rand10-using-rand7](https://github.com/Dinesh-vaish/Practic/tree/master/0470-implement-rand10-using-rand7) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0258-add-digits) |
 | [1250-check-if-it-is-a-good-array](https://github.com/Dinesh-vaish/Practic/tree/master/1250-check-if-it-is-a-good-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Dinesh-vaish/Practic/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Dinesh-vaish/Practic/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -619,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1929-concatenation-of-array) |
 ## Tree
 |  |
