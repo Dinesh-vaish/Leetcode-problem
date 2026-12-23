@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Dinesh-vaish/Practic/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0075-sort-colors) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Dinesh-vaish/Practic/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Dinesh-vaish/Practic/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0053-maximum-subarray) |
 | [0072-edit-distance](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0097-interleaving-string) |
@@ -617,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Dinesh-vaish/Practic/tree/master/0215-kth-largest-element-in-an-array) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/3737-count-subarrays-with-majority-element-i) |
