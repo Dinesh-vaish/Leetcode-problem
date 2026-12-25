@@ -432,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0100-same-tree) |
 | [0133-clone-graph](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0133-clone-graph) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0144-binary-tree-preorder-traversal) |
 | [0547-number-of-provinces](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0547-number-of-provinces) |
 | [0802-find-eventual-safe-states](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0802-find-eventual-safe-states) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/Dinesh-vaish/Practic/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
@@ -598,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0144-binary-tree-preorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0225-implement-stack-using-queues) |
 | [1021-remove-outermost-parentheses](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1021-remove-outermost-parentheses) |
@@ -646,11 +648,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0100-same-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0100-same-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0144-binary-tree-preorder-traversal) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
