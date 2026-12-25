@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1109-corporate-flight-bookings](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1109-corporate-flight-bookings) |
 | [1250-check-if-it-is-a-good-array](https://github.com/Dinesh-vaish/Practic/tree/master/1250-check-if-it-is-a-good-array) |
 | [1288-remove-covered-intervals](https://github.com/Dinesh-vaish/Practic/tree/master/1288-remove-covered-intervals) |
+| [1314-matrix-block-sum](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1314-matrix-block-sum) |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1406-stone-game-iii](https://github.com/Dinesh-vaish/Practic/tree/master/1406-stone-game-iii) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/Dinesh-vaish/Practic/tree/master/0079-word-search) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Dinesh-vaish/Practic/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1314-matrix-block-sum](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1314-matrix-block-sum) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/Dinesh-vaish/Practic/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [1572-matrix-diagonal-sum](https://github.com/Dinesh-vaish/Practic/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1672-richest-customer-wealth) |
@@ -694,6 +696,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0724-find-pivot-index) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1109-corporate-flight-bookings](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1109-corporate-flight-bookings) |
+| [1314-matrix-block-sum](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1314-matrix-block-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1732-find-the-highest-altitude](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1732-find-the-highest-altitude) |
