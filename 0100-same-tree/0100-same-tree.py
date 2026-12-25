@@ -1,20 +1,13 @@
 class Solution:
     def isSameTree(self, p, q):
-        # Dono nodes empty hain
-        if p is None and q is None:
-            return True
+        def dfs(p,q):
+            if p==None and q==None:
+                return True
+            if p==None or q==None:
+                return False
+            if p.val !=q.val:
+                return False
+            return dfs(p.left,q.left) and dfs(p.right,q.right)
+        return dfs(p,q)
 
-        # Sirf ek node empty hai
-        if p is None or q is None:
-            return False
-
-        # Values different hain
-        if p.val != q.val:
-            return False
-
-        # Left aur right subtree check karo
-        return (
-            self.isSameTree(p.left, q.left)
-            and
-            self.isSameTree(p.right, q.right)
-        )
+        
