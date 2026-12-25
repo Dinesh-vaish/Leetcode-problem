@@ -429,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Dinesh-vaish/Practic/tree/master/0079-word-search) |
+| [0094-binary-tree-inorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0100-same-tree) |
 | [0133-clone-graph](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0133-clone-graph) |
 | [0547-number-of-provinces](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0547-number-of-provinces) |
@@ -596,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Dinesh-vaish/Practic/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0071-simplify-path) |
+| [0094-binary-tree-inorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0225-implement-stack-using-queues) |
 | [1021-remove-outermost-parentheses](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1021-remove-outermost-parentheses) |
@@ -642,10 +644,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0100-same-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0100-same-tree) |
 ## Kosaraju's Algorithm
 |  |
