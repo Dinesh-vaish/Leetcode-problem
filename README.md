@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/Dinesh-vaish/Practic/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Dinesh-vaish/Practic/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/3842-toggle-light-bulbs) |
 | [4109-count-valid-suffix-sorts-ii](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Hash Table
 |  |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/Dinesh-vaish/Practic/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Dinesh-vaish/Practic/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/3842-toggle-light-bulbs) |
 | [4109-count-valid-suffix-sorts-ii](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Enumeration
 |  |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Dinesh-vaish/Practic/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Dinesh-vaish/Practic/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -653,6 +656,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1929-concatenation-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
