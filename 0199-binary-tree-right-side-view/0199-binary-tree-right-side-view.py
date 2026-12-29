@@ -12,16 +12,14 @@ class Solution:
         queue =deque()
         queue.append(root)
         while queue:
-            temp =root.val
             n =len(queue)
             for i in range(n):
                 node =queue.popleft()
                 if n-1==i:
-                    temp =node.val
+                    ans.append(node.val)
                 if node.left:
                     queue.append(node.left)
                 if node.right:
                     queue.append(node.right)
-            ans.append(temp)
         return ans
                 
