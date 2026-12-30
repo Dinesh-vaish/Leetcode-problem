@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0393-utf-8-validation](https://github.com/Dinesh-vaish/Practic/tree/master/0393-utf-8-validation) |
 | [0413-arithmetic-slices](https://github.com/Dinesh-vaish/Practic/tree/master/0413-arithmetic-slices) |
 | [0485-max-consecutive-ones](https://github.com/Dinesh-vaish/Practic/tree/master/0485-max-consecutive-ones) |
+| [0542-01-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0542-01-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0643-maximum-average-subarray-i) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Dinesh-vaish/Practic/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Dinesh-vaish/Practic/tree/master/0719-find-k-th-smallest-pair-distance) |
@@ -328,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0133-clone-graph](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0199-binary-tree-right-side-view) |
+| [0542-01-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0802-find-eventual-safe-states](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0802-find-eventual-safe-states) |
@@ -358,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/Dinesh-vaish/Practic/tree/master/0079-word-search) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Dinesh-vaish/Practic/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0542-01-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0542-01-matrix) |
 | [1314-matrix-block-sum](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1314-matrix-block-sum) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/Dinesh-vaish/Practic/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [1572-matrix-diagonal-sum](https://github.com/Dinesh-vaish/Practic/tree/master/1572-matrix-diagonal-sum) |
@@ -422,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0152-maximum-product-subarray) |
 | [0413-arithmetic-slices](https://github.com/Dinesh-vaish/Practic/tree/master/0413-arithmetic-slices) |
+| [0542-01-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0542-01-matrix) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Dinesh-vaish/Practic/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0792-number-of-matching-subsequences](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0792-number-of-matching-subsequences) |
 | [0877-stone-game](https://github.com/Dinesh-vaish/Practic/tree/master/0877-stone-game) |
