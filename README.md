@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Dinesh-vaish/Practic/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Dinesh-vaish/Practic/tree/master/0977-squares-of-a-sorted-array) |
+| [0994-rotting-oranges](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0997-find-the-town-judge) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1109-corporate-flight-bookings](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1109-corporate-flight-bookings) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0802-find-eventual-safe-states](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0802-find-eventual-safe-states) |
 | [0993-cousins-in-binary-tree](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0993-cousins-in-binary-tree) |
+| [0994-rotting-oranges](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/Dinesh-vaish/Practic/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Dinesh-vaish/Practic/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -363,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Dinesh-vaish/Practic/tree/master/0079-word-search) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Dinesh-vaish/Practic/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0542-01-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0542-01-matrix) |
+| [0994-rotting-oranges](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1314-matrix-block-sum](https://github.com/Dinesh-vaish/Leetcode-problem/tree/master/1314-matrix-block-sum) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/Dinesh-vaish/Practic/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
